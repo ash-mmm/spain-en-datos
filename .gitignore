@@ -1,0 +1,45 @@
+# Local datasets: intentionally omitted from this code-only repository
+/data/
+
+# Installed dependencies and package-manager caches
+node_modules/
+.npm/
+.pnpm-store/
+
+# Generated Next.js output and TypeScript files
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Test and analysis output
+coverage/
+playwright-report/
+test-results/
+.eslintcache
+
+# Local environment variables; keep a sanitised example if added later
+.env*
+!.env.example
+
+# Local logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local deployment-tool state (no provider selected)
+.vercel/
+.netlify/
+
+# Local certificates and private keys
+*.pem
+*.key
+
+# Local Python environment, caches and notebook checkpoints
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
